@@ -7,7 +7,13 @@ User Instructions
 Development memo
 =======================
 
-deploy to PyPI
+Versioning
+--------------
+
+version of suzu is defined in suzu/version.py, which is reffered by setup.py and other deployment scripts, *except for contents of README.rst and README-ja.rst*. 
+Please ensure the version is update before deployment.
+
+Deploy to PyPI
 ---------------------
 
 simply, 
@@ -16,6 +22,18 @@ simply,
 
    python setup.py sdist upload 
 
-bulid Windows package
+Bulid Windows package
 -------------------------
 
+The following packages are required.
+
+* Inno Setup (http://www.jrsoftware.org/isinfo.php) should be installed to package windows software
+* `pywin32 <https://pypi.org/project/pywin32/>`_ and `cx_Freeze <https://pypi.org/project/cx_Freeze/>`_ should be installed to build .exe by
+  
+  ::
+     
+     pip install pywin32
+     pip install cx_freeze
+
+First, confirm the path tho inno setup in make_package.bat is correct and run ``make_package.bat``.
+suzu-(version)-win-amd64.exe is build under ``dist`` folder, which is uploaded to ``release`` folder on github.com .
