@@ -1,0 +1,21 @@
+User Instructions
+=====================
+
+* English (https://github.com/takaakiaoki/suzu/blob/master/README.rst)
+* Japanese (https://github.com/takaakiaoki/suzu/blob/master/README-ja.rst)
+
+Development memo
+=======================
+
+deploy to PyPI
+---------------------
+
+simply, 
+
+.. code-block::
+
+   python setup.py sdist upload 
+
+bulid Windows package
+-------------------------
+
