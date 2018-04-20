@@ -28,10 +28,11 @@ Bulid Windows package
 The following packages are required.
 
 * Inno Setup (http://www.jrsoftware.org/isinfo.php) should be installed to package windows software
-* `pywin32 <https://pypi.org/project/pywin32/>`_ and `cx_Freeze <https://pypi.org/project/cx_Freeze/>`_ should be installed to build .exe by
+* `docutils <https://pypi.org/project/docutils/>`_, `pywin32 <https://pypi.org/project/pywin32/>`_ and `cx_Freeze <https://pypi.org/project/cx_Freeze/>`_ should be installed to build .exe by
   
   ::
      
+     pip install docutils
      pip install pywin32
      pip install cx_freeze
 
