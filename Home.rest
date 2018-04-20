@@ -7,6 +7,14 @@ User Instructions
 Development memo
 =======================
 
+Required python packages
+------------------------------
+
+::
+    
+   pip install lockfile
+
+
 Versioning
 --------------
 
